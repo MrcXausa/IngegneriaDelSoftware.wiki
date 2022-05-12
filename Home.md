@@ -13,19 +13,19 @@
 
 
 ## General 
-###Repository organization
-###Branching strategy
-###Product backlog
-###Definition of done
+### Repository organization
+### Branching strategy
+### Product backlog
+### Definition of done
 
-##Sprint #1
-###Goal
+## Sprint #1
+### Goal
 The goal for this first sprint is to implement the basic functions of our platform, the MAF registration and login and the championship setup.
 ###Sprint planning
-###Test cases
-###Sprint review
-###Product backlog refinement
-###Sprint retrospective
+### Test cases
+### Sprint review
+### Product backlog refinement
+### Sprint retrospective
 
 
 Github accounts:
