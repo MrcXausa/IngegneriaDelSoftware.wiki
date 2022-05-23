@@ -42,18 +42,3 @@ https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I
 ### Sprint retrospective
 
 
-Github accounts:
-- XausaMarco     : Marco Xausa
-- Mattiamene1    : Mattia Meneghin
-- riccardogilli  : Riccardo Gilli
-
-Product backlog link: https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
-
-Git branching strategy: feature branching
-
-definition of done:
-- il codice è stato adeguatamente commentato (con stato completato)
-- il codice è stato testato
-- è stata scritta la documentazione
-- il codice è stato committato e mergiato nella repository remota
-
