@@ -39,7 +39,20 @@ link sprint backlog e burndown chart (secondo foglio): https://docs.google.com/s
 ### Test cases
 https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I98w/edit?usp=sharing
 ### Sprint review
+Durante lo sprint review ci siamo trovati assieme per fare delle prove aggiuntive sul codice. Ci siamo inoltre confrontati sulla documentazione per vedere qual ora vi fossero problemi.
 ### Product backlog refinement
+Dopo aver discusso insieme e aver valutato i vari aspetti dell'implementazione dell'applicazione abbiamo deciso di suddividere la user story "visualizzazione Dati" in più userstory:
+ - visualizzazione dati gironi
+ - visualizzazione dati tabellone
+ - visualizzazione classifica marcatori
+ - visualizzazione partite programmate e disputate
+ - visualizzazione albo d'oro
+rivedendo così l'importance di diverse user stories oltre a queste
 ### Sprint retrospective
+Lo sviluppo delle api è cominciato un po' a rilento, dovuto anche alla necessità di prendere confidenza con la nuova piattaforma. Le prime due user stories hanno richiesto più tempo rispetto alle seconde due. 
+In generale tutto il gruppo è d'accordo che come primo sprint il carico di lavoro inserito nello sprint backlog sia stato adeguato, in quanto siamo riusciti a portare a termine per tempo le api richieste (anche se con un frontend "basico" e magari non sempre "esaustivo" nei controlli). L'iterazione degli elementi del gruppo è stata decisamente migliore rispetto a quella avuta durante la prima parte del corso e i momenti di condivisione di idee e opinioni sono decisamente aumentati. 
+Un membro del gruppo ha avuto maggiori difficoltà ed impegni durante questo primo sprint. Visto però il suo importante contributo nella prima parte del corso è stato comunque aiutato dal resto del gruppo.
+Un'aspetto condiviso su cui lavorare per il prossimo sprint è la miglior gestione del tempo da parte dei membri del team, riuscendo a dilazionare meglio durante la settimana i momenti di sviluppo di codice e lavoro sulle task, mantenendo un maggiore impegno a rispettare anche i daily scrum meeting.
+
 
 
