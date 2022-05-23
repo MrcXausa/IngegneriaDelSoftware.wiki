@@ -11,16 +11,20 @@ L’utente che visualizza il sito senza essere loggato potrà semplicemente vede
 
 
 ### links:
- - github
- - apiary
- - heroku
+ - github: https://github.com/MrcXausa/IngegneriaDelSoftware.git
+ - apiary: https://mrcxausa.docs.apiary.io/
 
 
 ## General 
 ### Repository organization
 ### Branching strategy
 ### Product backlog
+link: https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
 ### Definition of done
+- il codice è stato adeguatamente commentato 
+- il codice è stato testato
+- è stata scritta la documentazione
+- il codice è stato committato e mergiato nella repository remota
 
 ## Sprint #1
 ### Goal
