@@ -1,16 +1,16 @@
 ## Introduction
-### Students:
+### Students
 - Marco Xausa
 - Mattia Meneghin
 - Riccardo Gilli
 
-### Project idea:
+### Project idea
 L’idea del nostro progetto è realizzare un sito web che permetta la visualizzazione delle statistiche di un torneo amatoriale di calcetto. Attraverso la piattaforma, l’organizzatore (MAF) potrà creare un torneo e gestire le iscrizioni delle squadre e la candidatura degli arbitri. Sarà disponibile una sezione notizie nella quale arbitri e giocatori potranno inserire informazioni e news. 
 Oltre a questa funzione, ogni arbitro può accedere alla piattaforma per poter inserire i referti delle partite che ha arbitrato, con conseguente aggiornamento delle statistiche.
 L’utente che visualizza il sito senza essere loggato potrà semplicemente vedere le classifiche dei gironi, il tabellone finale e la classifica marcatori. Inoltre potrà procedere a candidarsi come arbitro o iscrivere una squadra se quest'ultime sono ancora possibili. 
 
 
-### links:
+### links
  - github:  https://github.com/MrcXausa/IngegneriaDelSoftware.git
  - apiary:  https://mrcxausa.docs.apiary.io/
  - UI Repo: https://github.com/Mattiamene1/WebAppTorneo.git
