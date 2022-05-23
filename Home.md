@@ -18,7 +18,7 @@ L’utente che visualizza il sito senza essere loggato potrà semplicemente vede
 
 ## General 
 ### Repository organization
-La repository, oltre alla root principale, ha tre cartelle, controllers, middlewares e models. Queste rispettivamente contengono gli l'implementazione degli endpoints, i middlewares necessari(ad esempio per il check del token di login) e gli schema per il database mongodb. Nella root sono presenti il file server.js (il principale) e il file routers.js che contiene tutte le routespossibili implementate. 
+La repository, oltre alla root principale, ha tre cartelle: controllers, middlewares e models. Queste rispettivamente contengono gli l'implementazione degli endpoints, i middlewares necessari(ad esempio per il check del token di login) e gli schema per il database mongodb. Nella root sono presenti il file server.js (il principale) e il file routers.js che contiene tutte le routespossibili implementate. 
 Sono presenti diversi file funzionali cone .gitignore e .env.sample. Nella cartella di progetto locale sono presenti alcuni file non caricati su github in quanto setup di servizi esterni contenenti credenziali d'accesso a servizi di autenticazione terzi (firebase-key.json)
 ### Branching strategy
 feature branching
@@ -39,7 +39,7 @@ link sprint backlog e burndown chart (secondo foglio): https://docs.google.com/s
 ### Test cases
 https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I98w/edit?usp=sharing
 ### Sprint review
-Durante lo sprint review ci siamo trovati assieme per fare delle prove aggiuntive sul codice. Ci siamo inoltre confrontati sulla documentazione per vedere qual ora vi fossero problemi.
+Durante lo sprint review ci siamo trovati assieme per fare delle prove aggiuntive sul codice. Ci siamo inoltre confrontati sulla documentazione per vedere qualora vi fossero problemi.
 ### Product backlog refinement
 Dopo aver discusso insieme e aver valutato i vari aspetti dell'implementazione dell'applicazione abbiamo deciso di suddividere la user story "visualizzazione Dati" in più userstory:
  - visualizzazione dati gironi
