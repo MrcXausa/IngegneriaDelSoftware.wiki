@@ -17,9 +17,12 @@ L’utente che visualizza il sito senza essere loggato potrà semplicemente vede
 
 ## General 
 ### Repository organization
+La repository, oltre alla root principale, ha tre cartelle, controllers, middlewares e models. Queste rispettivamente contengono gli l'implementazione degli endpoints, i middlewares necessari(ad esempio per il check del token di login) e gli schema per il database mongodb. Nella root sono presenti il file server.js (il principale) e il file routers.js che contiene tutte le routespossibili implementate. 
+Sono presenti diversi file funzionali cone .gitignore e .env.sample. Nella cartella di progetto locale sono presenti alcuni file non caricati su github in quanto setup di servizi esterni contenenti credenziali d'accesso a servizi di autenticazione terzi (firebase-key.json)
 ### Branching strategy
+feature branching
 ### Product backlog
-link: https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
+link (primo foglio): https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
 ### Definition of done
 - il codice è stato adeguatamente commentato 
 - il codice è stato testato
@@ -28,8 +31,10 @@ link: https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP6
 
 ## Sprint #1
 ### Goal
-The goal for this first sprint is to implement the basic functions of our platform, the MAF registration and login and the championship setup.
+Il goal per questo sprint è implementare le funzioni primarie della piattaforma, ossia la registrazione e login del maf e la creazione del torneo. 
 ###Sprint planning
+La programmazione dello sprint è stata tranquilla. La discussione riguardante quali user tories è stata abbastanza condivisa da tutti, vista la capacity iniziale. La stima degli effort ha visto spesso da parte dei tre membri stime diverse, dovute anche alla diversa esperienza dei componenti.
+link sprint backlog e burndown chart (secondo foglio): https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
 ### Test cases
 https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I98w/edit?usp=sharing
 ### Sprint review
