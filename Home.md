@@ -23,6 +23,7 @@
 The goal for this first sprint is to implement the basic functions of our platform, the MAF registration and login and the championship setup.
 ###Sprint planning
 ### Test cases
+https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I98w/edit?usp=sharing
 ### Sprint review
 ### Product backlog refinement
 ### Sprint retrospective
