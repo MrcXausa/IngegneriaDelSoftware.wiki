@@ -14,6 +14,8 @@ L’utente che visualizza il sito senza essere loggato potrà semplicemente vede
  - github:  https://github.com/MrcXausa/IngegneriaDelSoftware.git
  - apiary:  https://mrcxausa.docs.apiary.io/
  - UI Repo: https://github.com/Mattiamene1/WebAppTorneo.git
+ - Heroku:  https://ids-frontend.herokuapp.com/
+
 
 
 ## General 
@@ -35,9 +37,6 @@ link (primo foglio): https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD
 Il goal per questo sprint è implementare le funzioni primarie della piattaforma, ossia la registrazione e login del maf e la creazione del torneo. 
 ### Sprint planning
 La programmazione dello sprint è stata tranquilla. La discussione riguardante quali user stories aggiungere allo sprint backlog è stata abbastanza condivisa da tutti, vista la capacity iniziale. La stima degli effort ha visto spesso da parte dei tre membri stime diverse, dovute anche alla diversa esperienza dei componenti.
-link sprint backlog e burndown chart (secondo foglio): https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
-### Test cases
-https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I98w/edit?usp=sharing
 ### Sprint review
 Durante lo sprint review ci siamo trovati assieme per fare delle prove aggiuntive sul codice. Ci siamo inoltre confrontati sulla documentazione per vedere qualora vi fossero problemi.
 ### Product backlog refinement
@@ -54,5 +53,22 @@ In generale tutto il gruppo è d'accordo che come primo sprint il carico di lavo
 Un membro del gruppo ha avuto maggiori difficoltà ed impegni durante questo primo sprint. Visto però il suo importante contributo nella prima parte del corso è stato comunque aiutato dal resto del gruppo.
 Un'aspetto condiviso su cui lavorare per il prossimo sprint è la miglior gestione del tempo da parte dei membri del team, riuscendo a dilazionare meglio durante la settimana i momenti di sviluppo di codice e lavoro sulle task, mantenendo un maggiore impegno a rispettare anche i daily scrum meeting.
 
+## Sprint #2
+### Goal
+Il goal per questo sprint è implementare le funzioni principali della piattaforma, ossia log in Arbitro, l'avvio torneo, programmazione partite, la candidatura della squadre, l'approvazione delle squadre, la visualizzazione delle partite e l'inserimento dei referti.
+### Sprint planning
+La programmazione dello sprint è stata eseguita correttamente, anche se non è stato considerato il tempo necessario per l'implementazione dei test finali. La discussione riguardante quali user stories aggiungere allo sprint backlog è stata abbastanza condivisa da tutti, vista la capacity iniziale. La stima degli effort ha evidenziato nuovamente stime diverse.
+### Sprint review
+Durante lo sprint review ci siamo trovati assieme per testare il codice. Ci siamo inoltre confrontati sulla documentazione per vedere qualora vi fossero problemi. Ci siamo inoltre aiutati in situazioni di blocco, ove spesso, l'aiuto di un componente ha velocizzato la risoluzione.
+### Product backlog refinement
+Dopo aver discusso insieme e aver valutato i vari aspetti dell'implementazione dell'applicazione abbiamo deciso di suddividere la user story
+### Sprint retrospective
+Lo sviluppo delle api è cominciato un po' a rilento, dovuto anche alla necessità di prendere confidenza con la nuova piattaforma. La user story inserimento referti è risultata essere più impegnativa del previsto. 
+E' emerso che la mole di lavoro del secondo sprint inserito nello sprint backlog sia stato eccessivo, poiché è stato un po' sottovalutato l'impegno per i test automatici. Nonostante ciò, le user stories le abbiamo terminate tutte. 
+Il membro del gruppo che ha avuto difficoltà nel primo sprint ha recuperato e ha implementato la user story forse più corposa. Nel secondo sprint la suddivisione del lavoro è stata pressoché equa.
 
+### Sprint backlog e burndown chart: 
+link: https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
 
+### Test cases:
+link: https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA83wal3I98w/edit?usp=sharing
