@@ -71,6 +71,14 @@ E' emerso che la mole di lavoro del secondo sprint inserito nello sprint backlog
 Il membro del gruppo che ha avuto difficoltà nel primo sprint ha implementato due userstories.
 Nel product backlog non sono stati apportati cambiamenti.
 
+## Sezione finale
+### Diagramma infrastrutturale
+Il deploy finale prevede un frontend deployato su heroku tramite github actions, con un backend anch'esso su heroku che ci ha permesso di gestire la parte ci continuos integration e continuous deployment e un database remoto gestito da un cluster mongodb.
+link frontend: https://ids-frontend.herokuapp.com/
+
+
+
+
 
 
 
