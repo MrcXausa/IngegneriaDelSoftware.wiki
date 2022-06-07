@@ -55,7 +55,7 @@ Un'aspetto condiviso su cui lavorare per il prossimo sprint è la miglior gestio
 
 ## Sprint #2
 ### Goal
-Il goal per questo sprint è implementare le funzioni principali della piattaforma, ossia log in Arbitro, l'avvio torneo, programmazione partite, la candidatura della squadre, l'approvazione delle squadre, la visualizzazione delle partite e l'inserimento dei referti.
+Il goal per questo sprint è implementare le funzioni principali (subito seconde a quelle del primo sprint) della piattaforma, ossia log in Arbitro, l'avvio torneo, programmazione partite, la candidatura della squadre, l'approvazione delle squadre, la visualizzazione delle partite e l'inserimento dei referti.
 ### Sprint planning
 La programmazione dello sprint è stata eseguita correttamente, anche se non è stato considerato il tempo necessario per l'implementazione dei test finali. La discussione riguardante quali user stories aggiungere allo sprint backlog è stata abbastanza condivisa da tutti, vista la capacity iniziale. La stima degli effort ha evidenziato nuovamente stime diverse.
 Sprint backlog e burndown chart link: https://docs.google.com/spreadsheets/d/1hJ5QkSRzjCNn2n8TOQD_BdcpN8CLl_1aP63Df5y8LuA/edit?usp=sharing
@@ -67,9 +67,8 @@ Durante lo sprint review ci siamo trovati assieme per testare il codice. Ci siam
 Rispetto lo sprint precedente sono state riviste alcune importance, ed in generale sono state rimappate tutte in multipli di 10
 ### Sprint retrospective
 Lo sprint è cominciato in maniera più sciolta del primo. La user story inserimento referti è risultata essere più impegnativa del previsto. 
-E' emerso che la mole di lavoro del secondo sprint inserito nello sprint backlog sia stato eccessivo, poiché è stato un po' sottovalutato l'impegno per i test automatici. In generale nella stima del tempo dei singoli task è stata fatta una diffusa sottostima minima. Nonostante ciò, le user stories sono state terminate tutte. 
+E' emerso che la mole di lavoro del secondo sprint inserito nello sprint backlog sia stato eccessivo, poiché è stato un po' sottovalutato l'impegno per i test automatici. In generale nella stima del tempo dei singoli task è stata fatta una diffusa sottostima minima. Nonostante ciò, le user stories sono state terminate tutte.
 Il membro del gruppo che ha avuto difficoltà nel primo sprint ha implementato due userstories.
-Nel product backlog non sono stati apportati cambiamenti.
 
 ## Sezione finale
 ### Diagramma infrastrutturale
