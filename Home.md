@@ -64,7 +64,7 @@ link: https://docs.google.com/spreadsheets/d/10BRcD4pxxC2xOm4vqWm0oPN-0ZCNahQYA8
 ### Sprint review
 Durante lo sprint review ci siamo trovati assieme per testare il codice. Ci siamo inoltre confrontati sulla documentazione per vedere qualora vi fossero problemi. Ci siamo inoltre aiutati in situazioni di blocco, ove spesso, l'aiuto di un componente ha velocizzato la risoluzione.
 ### Product backlog refinement
-Dopo aver discusso insieme e aver valutato i vari aspetti dell'implementazione dell'applicazione abbiamo deciso di suddividere la user story
+Rispetto lo sprint precedente sono state riviste alcune importance, ed in generale sono state rimappate tutte in multipli di 10
 ### Sprint retrospective
 Lo sprint è cominciato in maniera più sciolta del primo. La user story inserimento referti è risultata essere più impegnativa del previsto. 
 E' emerso che la mole di lavoro del secondo sprint inserito nello sprint backlog sia stato eccessivo, poiché è stato un po' sottovalutato l'impegno per i test automatici. In generale nella stima del tempo dei singoli task è stata fatta una diffusa sottostima minima. Nonostante ciò, le user stories sono state terminate tutte. 
